@@ -1,0 +1,7 @@
+{
+  "name": "acme-path-utils",
+  "version": "0.1.0",
+  "description": "Small path helpers",
+  "main": "index.js",
+  "license": "MIT"
+}
